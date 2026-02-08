@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile & Resume Builder</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h1>Student Profile & Resume Builder</h1>
+  <p>Enter your details below and generate your profile.</p>
+
+  <div class="form-box">
+    <input type="text" id="name" placeholder="Enter Name" />
+    <input type="text" id="roll" placeholder="Enter Roll Number" />
+    <input type="text" id="branch" placeholder="Enter Branch" />
+    <input type="text" id="year" placeholder="Enter Year" />
+    <input type="text" id="skills" placeholder="Enter Skills (comma separated)" />
+    <input type="email" id="email" placeholder="Enter Email" />
+
+    <button 
+    onclick="generateProfile()">Generate 
+    Profile</button>
+  </div>
+
+  <button onclick="addStudent()">Add Students</button>
+  <button onclick="showAllStudents()">Show All Students</button>
+  <button onclick="clearAllStudents()">Clear All Students</button>
+
+  <div class="output-box" id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
